@@ -1,5 +1,9 @@
 # iPad 3 (GSM) (J2A): identity from public sources
 # (tools/catalog/generate). No Orchard bring-up yet; see docs/device-bring-up.md.
+# Reported on X by @AshishTembhekar (2026-12-03): Omarchy A booting from this iPad's own flash
+# (iPad3,3, 32 GB, jailbroken iOS 9.3.6, semi-tethered) to a usable touch desktop, with his own
+# changes not in Orchard yet (A5X flash storage above all); nothing here is marked working until
+# they are merged.
 schema = 1
 kind = "hardware.device"
 
